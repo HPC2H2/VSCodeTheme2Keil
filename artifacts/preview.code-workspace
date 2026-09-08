@@ -1,0 +1,288 @@
+{
+  "folders": [
+    {
+      "path": "../examples"
+    }
+  ],
+  "settings": {
+    "workbench.colorTheme": "Dark Modern",
+    "workbench.colorCustomizations": {
+      "editor.background": "#1E1E1E",
+      "editor.foreground": "#9CDCFE",
+      "editor.selectionForeground": "#000000",
+      "editor.selectionBackground": "#005EB3",
+      "editorCursor.foreground": "#FFFFFF",
+      "editor.lineHighlightBackground": "#000000",
+      "editorRuler.foreground": "#66FAFA",
+      "editorBracketMatch.background": "#007ACC",
+      "editorBracketHighlight.unexpectedBracket.foreground": "#FF0000"
+    },
+    "editor.tokenColorCustomizations": {
+      "textMateRules": [
+        {
+          "name": "Keil style.cpp.4: Number",
+          "scope": [
+            "source.c constant.numeric",
+            "source.cpp constant.numeric"
+          ],
+          "settings": {
+            "foreground": "#4EC9B0",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.cpp.10: Operator, Block, Brackets",
+          "scope": [
+            "source.c keyword.operator",
+            "source.c punctuation.section.block",
+            "source.cpp keyword.operator",
+            "source.cpp punctuation.section.block"
+          ],
+          "settings": {
+            "foreground": "#DCDCDC",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.cpp.1: Block Comment",
+          "scope": [
+            "source.c comment.block",
+            "source.cpp comment.block"
+          ],
+          "settings": {
+            "foreground": "#57A64A",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.cpp.2: Line Comment",
+          "scope": [
+            "source.c comment.line.double-slash",
+            "source.cpp comment.line.double-slash"
+          ],
+          "settings": {
+            "foreground": "#007F00",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.cpp.5: Keyword",
+          "scope": [
+            "source.c keyword.control",
+            "source.c storage.type",
+            "source.c storage.modifier",
+            "source.cpp keyword.control",
+            "source.cpp storage.type",
+            "source.cpp storage.modifier"
+          ],
+          "settings": {
+            "foreground": "#007ACC",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.cpp.6: String",
+          "scope": [
+            "source.c string.quoted.double",
+            "source.c string.quoted.other.lt-gt.include",
+            "source.cpp string.quoted.double",
+            "source.cpp string.quoted.other.lt-gt.include"
+          ],
+          "settings": {
+            "foreground": "#FF80FF",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.cpp.11: Identifier",
+          "scope": [
+            "source.c variable.other.readwrite",
+            "source.c variable",
+            "source.c entity.name.function",
+            "source.cpp variable.other.readwrite",
+            "source.cpp variable",
+            "source.cpp entity.name.function"
+          ],
+          "settings": {
+            "foreground": "#DCDCDC",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.cpp.9: Preprocessor",
+          "scope": [
+            "source.c keyword.control.directive",
+            "source.c meta.preprocessor",
+            "source.cpp keyword.control.directive",
+            "source.cpp meta.preprocessor"
+          ],
+          "settings": {
+            "foreground": "#4EC9B0",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.cpp.7: Character",
+          "scope": [
+            "source.c string.quoted.single",
+            "source.cpp string.quoted.single"
+          ],
+          "settings": {
+            "foreground": "#FF80FF",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.cpp.16: User Keyword / Label",
+          "scope": [
+            "source.c entity.name.label",
+            "source.c support.type",
+            "source.cpp entity.name.label",
+            "source.cpp support.type"
+          ],
+          "settings": {
+            "foreground": "#9CDCFE",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.cpp.12: Incomplete String",
+          "scope": [
+            "source.c invalid.illegal.unterminated-string",
+            "source.cpp invalid.illegal.unterminated-string"
+          ],
+          "settings": {
+            "foreground": "#FF80FF",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.asm.1: Comment",
+          "scope": [
+            "source.asm comment.line.semicolon"
+          ],
+          "settings": {
+            "foreground": "#616161",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.asm.2: Number",
+          "scope": [
+            "source.asm constant.numeric"
+          ],
+          "settings": {
+            "foreground": "#FF0000",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.asm.3: String",
+          "scope": [
+            "source.asm string.quoted.double"
+          ],
+          "settings": {
+            "foreground": "#7F007F",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.asm.4: Operator",
+          "scope": [
+            "source.asm keyword.operator"
+          ],
+          "settings": {
+            "foreground": "#000000",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.asm.5: Identifier",
+          "scope": [
+            "source.asm variable.other"
+          ],
+          "settings": {
+            "foreground": "#000000",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.asm.6: CPU Instruction",
+          "scope": [
+            "source.asm keyword.instruction"
+          ],
+          "settings": {
+            "foreground": "#0000FF",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.asm.7: FPU Instruction",
+          "scope": [
+            "source.asm keyword.instruction.fpu"
+          ],
+          "settings": {
+            "foreground": "#0000FF",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.asm.9: Assembler Directive",
+          "scope": [
+            "source.asm keyword.control.directive"
+          ],
+          "settings": {
+            "foreground": "#0000FF",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.asm.10: Assembler Directive Operand",
+          "scope": [
+            "source.asm meta.directive.operand"
+          ],
+          "settings": {
+            "foreground": "#0000FF",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.asm.11: Comment Block",
+          "scope": [
+            "source.asm comment.block"
+          ],
+          "settings": {
+            "foreground": "#007F00",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.asm.12: Character/String (single quote)",
+          "scope": [
+            "source.asm string.quoted.single"
+          ],
+          "settings": {
+            "foreground": "#7F007F",
+            "fontStyle": ""
+          }
+        },
+        {
+          "name": "Keil style.asm.8: Register / User Keywords / Label",
+          "scope": [
+            "source.asm variable.language.register"
+          ],
+          "settings": {
+            "foreground": "#46AA03",
+            "fontStyle": ""
+          }
+        }
+      ]
+    },
+    "editor.semanticHighlighting.enabled": false,
+    "editor.bracketPairColorization.enabled": false,
+    "editor.fontFamily": "Consolas",
+    "editor.fontSize": 18,
+    "editor.minimap.enabled": false,
+    "editor.renderLineHighlight": "all"
+  }
+}

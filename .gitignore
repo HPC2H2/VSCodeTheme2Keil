@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+artifacts/keil-runtime/
+artifacts/vscode-user/
+artifacts/vscode-extensions/
+artifacts/*.log

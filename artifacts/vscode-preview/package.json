@@ -1,0 +1,26 @@
+{
+  "name": "keil-theme-preview",
+  "displayName": "Keil Theme Preview",
+  "version": "0.0.1",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Keil Converted",
+        "uiTheme": "vs-dark",
+        "path": "./keil-theme.json"
+      },
+      {
+        "label": "VSCode Source",
+        "uiTheme": "vs-dark",
+        "path": "./source-theme.json"
+      }
+    ]
+  }
+}

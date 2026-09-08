@@ -1,0 +1,212 @@
+{
+  "direction": "vscode-to-keil",
+  "warnings": [
+    "Conversion is approximate: multiple VS Code scopes collapse into one Keil style.",
+    "ASM scopes depend on the installed grammar (source.asm assumed).",
+    "Semantic tokens are not evaluated; conversion uses TextMate tokenColors.",
+    "Preserved unmapped styles (including cpp.86 and brace attributes without a counterpart), fonts, and editor settings.",
+    "Alpha colors are composited over editor.background; token backgrounds are not mapped."
+  ],
+  "mapped": {
+    "style.cpp.4": {
+      "element": "Number",
+      "scope": "constant.numeric",
+      "foreground": "#FFC58F"
+    },
+    "style.cpp.10": {
+      "element": "Operator, Block, Brackets",
+      "scope": "keyword.operator",
+      "foreground": "#99FFFF"
+    },
+    "style.cpp.1": {
+      "element": "Block Comment",
+      "scope": "comment.block",
+      "foreground": "#7285B7"
+    },
+    "style.cpp.2": {
+      "element": "Line Comment",
+      "scope": "comment.line.double-slash",
+      "foreground": "#7285B7"
+    },
+    "style.cpp.5": {
+      "element": "Keyword",
+      "scope": "keyword.control",
+      "foreground": "#EBBBFF"
+    },
+    "style.cpp.6": {
+      "element": "String",
+      "scope": "string.quoted.double",
+      "foreground": "#D1F1A9"
+    },
+    "style.cpp.11": {
+      "element": "Identifier",
+      "scope": "variable.other.readwrite",
+      "foreground": "#FF9DA4"
+    },
+    "style.cpp.9": {
+      "element": "Preprocessor",
+      "scope": "keyword.control.directive",
+      "foreground": "#EBBBFF"
+    },
+    "style.cpp.7": {
+      "element": "Character",
+      "scope": "string.quoted.single",
+      "foreground": "#D1F1A9"
+    },
+    "style.cpp.16": {
+      "element": "User Keyword / Label",
+      "scope": "support.type",
+      "foreground": "#FFEEAD"
+    },
+    "style.cpp.12": {
+      "element": "Incomplete String",
+      "scope": "invalid.illegal.unterminated-string",
+      "foreground": "#A92049"
+    },
+    "style.asm.1": {
+      "element": "Comment",
+      "scope": "comment.line.semicolon",
+      "foreground": "#7285B7"
+    },
+    "style.asm.2": {
+      "element": "Number",
+      "scope": "constant.numeric",
+      "foreground": "#FFC58F"
+    },
+    "style.asm.3": {
+      "element": "String",
+      "scope": "string.quoted.double",
+      "foreground": "#D1F1A9"
+    },
+    "style.asm.4": {
+      "element": "Operator",
+      "scope": "keyword.operator",
+      "foreground": "#99FFFF"
+    },
+    "style.asm.5": {
+      "element": "Identifier",
+      "scope": "variable.other",
+      "foreground": "#FF9DA4"
+    },
+    "style.asm.6": {
+      "element": "CPU Instruction",
+      "scope": "keyword.instruction",
+      "foreground": "#EBBBFF"
+    },
+    "style.asm.7": {
+      "element": "FPU Instruction",
+      "scope": "keyword.instruction.fpu",
+      "foreground": "#EBBBFF"
+    },
+    "style.asm.9": {
+      "element": "Assembler Directive",
+      "scope": "keyword.control.directive",
+      "foreground": "#EBBBFF"
+    },
+    "style.asm.10": {
+      "element": "Assembler Directive Operand",
+      "scope": "variable.other",
+      "foreground": "#FF9DA4"
+    },
+    "style.asm.11": {
+      "element": "Comment Block",
+      "scope": "comment.block",
+      "foreground": "#7285B7"
+    },
+    "style.asm.12": {
+      "element": "Character/String (single quote)",
+      "scope": "string.quoted.single",
+      "foreground": "#D1F1A9"
+    },
+    "style.asm.8": {
+      "element": "Register / User Keywords / Label",
+      "scope": "variable.language.register",
+      "foreground": "#FF9DA4"
+    }
+  },
+  "source_language": "cpp",
+  "updates": {
+    "style.cpp.32": "font:Fixedsys,size:14,fore:#FFFFFF,back:#002451",
+    "style.asm.32": "font:Courier New,size:10,fore:#FFFFFF,back:#002451",
+    "style.txt.32": "font:Verdana,size:10,fore:#FFFFFF,back:#002451",
+    "style.cpp.4": "font:Fixedsys,size:14,fore:#FFC58F,back:#002451,notbold,notitalic,notunderlined",
+    "style.cpp.10": "font:Fixedsys,size:14,fore:#99FFFF,back:#002451,notbold,notitalic,notunderlined",
+    "style.cpp.1": "font:Fixedsys,size:14,fore:#7285B7,back:#002451,notbold,notitalic,notunderlined",
+    "style.cpp.2": "font:Fixedsys,size:14,fore:#7285B7,back:#002451,notbold,notitalic,notunderlined",
+    "style.cpp.5": "font:Fixedsys,size:14,fore:#EBBBFF,back:#002451,notbold,notitalic,notunderlined",
+    "style.cpp.6": "font:Fixedsys,size:14,fore:#D1F1A9,back:#002451,notbold,notitalic,notunderlined",
+    "style.cpp.11": "font:Fixedsys,size:14,fore:#FF9DA4,back:#002451,notbold,notitalic,notunderlined",
+    "style.cpp.9": "font:Fixedsys,size:14,fore:#EBBBFF,back:#002451,notbold,notitalic,notunderlined",
+    "style.cpp.7": "font:Fixedsys,size:14,fore:#D1F1A9,back:#002451,notbold,notitalic,notunderlined",
+    "style.cpp.16": "font:Fixedsys,size:14,fore:#FFEEAD,back:#002451,notbold,notitalic,notunderlined",
+    "style.cpp.12": "font:Fixedsys,size:14,fore:#A92049,back:#002451,notbold,notitalic,notunderlined",
+    "style.asm.1": "font:Courier New,size:10,fore:#7285B7,back:#002451,notbold,notitalic,notunderlined",
+    "style.asm.2": "font:Courier New,size:10,fore:#FFC58F,back:#002451,notbold,notitalic,notunderlined",
+    "style.asm.3": "font:Courier New,size:10,fore:#D1F1A9,back:#002451,notbold,notitalic,notunderlined",
+    "style.asm.4": "font:Courier New,size:10,fore:#99FFFF,back:#002451,notbold,notitalic,notunderlined",
+    "style.asm.5": "font:Courier New,size:10,fore:#FF9DA4,back:#002451,notbold,notitalic,notunderlined",
+    "style.asm.6": "font:Courier New,size:10,fore:#EBBBFF,back:#002451,notbold,notitalic,notunderlined",
+    "style.asm.7": "font:Courier New,size:10,fore:#EBBBFF,back:#002451,notbold,notitalic,notunderlined",
+    "style.asm.9": "font:Courier New,size:10,fore:#EBBBFF,back:#002451,notbold,notitalic,notunderlined",
+    "style.asm.10": "font:Courier New,size:10,fore:#FF9DA4,back:#002451,notbold,notitalic,notunderlined",
+    "style.asm.11": "font:Courier New,size:10,fore:#7285B7,back:#002451,notbold,notitalic,notunderlined",
+    "style.asm.12": "font:Courier New,size:10,fore:#D1F1A9,back:#002451,notbold,notitalic,notunderlined",
+    "style.asm.8": "font:Courier New,size:10,fore:#FF9DA4,back:#002451,notbold,notitalic,notunderlined",
+    "selection.fore": "#FFFFFF",
+    "selection.back": "#003F8E",
+    "caret.fore": "#FFFFFF",
+    "caret.back": "#00346E"
+  },
+  "unmapped_colors": [
+    "activityBar.background",
+    "badge.background",
+    "badge.foreground",
+    "debugToolBar.background",
+    "dropdown.background",
+    "editorGroup.border",
+    "editorGroup.dropBackground",
+    "editorGroupHeader.tabsBackground",
+    "editorHoverWidget.background",
+    "editorHoverWidget.border",
+    "editorLineNumber.activeForeground",
+    "editorWhitespace.foreground",
+    "editorWidget.background",
+    "errorForeground",
+    "focusBorder",
+    "input.background",
+    "list.activeSelectionBackground",
+    "list.highlightForeground",
+    "list.hoverBackground",
+    "list.inactiveSelectionBackground",
+    "minimap.selectionHighlight",
+    "peekViewResult.background",
+    "pickerGroup.foreground",
+    "ports.iconRunningProcessForeground",
+    "progressBar.background",
+    "quickInputList.focusBackground",
+    "sideBar.background",
+    "statusBar.background",
+    "statusBar.debuggingBackground",
+    "statusBar.noFolderBackground",
+    "statusBarItem.remoteBackground",
+    "tab.inactiveBackground",
+    "tab.lastPinnedBorder",
+    "terminal.ansiBlack",
+    "terminal.ansiBlue",
+    "terminal.ansiBrightBlack",
+    "terminal.ansiBrightBlue",
+    "terminal.ansiBrightCyan",
+    "terminal.ansiBrightGreen",
+    "terminal.ansiBrightMagenta",
+    "terminal.ansiBrightRed",
+    "terminal.ansiBrightWhite",
+    "terminal.ansiBrightYellow",
+    "terminal.ansiCyan",
+    "terminal.ansiGreen",
+    "terminal.ansiMagenta",
+    "terminal.ansiRed",
+    "terminal.ansiWhite",
+    "terminal.ansiYellow",
+    "titleBar.activeBackground"
+  ]
+}

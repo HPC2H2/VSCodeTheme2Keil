@@ -1,0 +1,105 @@
+{
+  "direction": "keil-to-vscode",
+  "mapped": {
+    "style.cpp.4": {
+      "foreground": "#4EC9B0",
+      "fontStyle": ""
+    },
+    "style.cpp.10": {
+      "foreground": "#DCDCDC",
+      "fontStyle": ""
+    },
+    "style.cpp.1": {
+      "foreground": "#57A64A",
+      "fontStyle": ""
+    },
+    "style.cpp.2": {
+      "foreground": "#007F00",
+      "fontStyle": ""
+    },
+    "style.cpp.5": {
+      "foreground": "#007ACC",
+      "fontStyle": ""
+    },
+    "style.cpp.6": {
+      "foreground": "#FF80FF",
+      "fontStyle": ""
+    },
+    "style.cpp.11": {
+      "foreground": "#DCDCDC",
+      "fontStyle": ""
+    },
+    "style.cpp.9": {
+      "foreground": "#4EC9B0",
+      "fontStyle": ""
+    },
+    "style.cpp.7": {
+      "foreground": "#FF80FF",
+      "fontStyle": ""
+    },
+    "style.cpp.16": {
+      "foreground": "#9CDCFE",
+      "fontStyle": ""
+    },
+    "style.cpp.12": {
+      "foreground": "#FF80FF",
+      "fontStyle": ""
+    },
+    "style.asm.1": {
+      "foreground": "#616161",
+      "fontStyle": ""
+    },
+    "style.asm.2": {
+      "foreground": "#FF0000",
+      "fontStyle": ""
+    },
+    "style.asm.3": {
+      "foreground": "#7F007F",
+      "fontStyle": ""
+    },
+    "style.asm.4": {
+      "foreground": "#000000",
+      "fontStyle": ""
+    },
+    "style.asm.5": {
+      "foreground": "#000000",
+      "fontStyle": ""
+    },
+    "style.asm.6": {
+      "foreground": "#0000FF",
+      "fontStyle": ""
+    },
+    "style.asm.7": {
+      "foreground": "#0000FF",
+      "fontStyle": ""
+    },
+    "style.asm.9": {
+      "foreground": "#0000FF",
+      "fontStyle": ""
+    },
+    "style.asm.10": {
+      "foreground": "#0000FF",
+      "fontStyle": ""
+    },
+    "style.asm.11": {
+      "foreground": "#007F00",
+      "fontStyle": ""
+    },
+    "style.asm.12": {
+      "foreground": "#7F007F",
+      "fontStyle": ""
+    },
+    "style.asm.8": {
+      "foreground": "#46AA03",
+      "fontStyle": ""
+    }
+  },
+  "warnings": [
+    "C++ default foreground/background represents all editors; distinct ASM/TXT backgrounds cannot be represented.",
+    "cpp.34 foreground, cpp.35 background, cpp.86, per-token backgrounds and per-style fonts have no direct theme equivalent.",
+    "Semantic highlighting disabled so language servers do not replace the converted colors.",
+    "Mapping is approximate; ASM requires a grammar with matching source.asm scopes.",
+    "Existing VS Code template rules are retained; more-specific rules can override generated rules.",
+    "Editor behavior (tabs, code page, completion, alpha fading) is not part of a VS Code color theme."
+  ]
+}

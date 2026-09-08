@@ -1,0 +1,22 @@
+test_alpha_is_last_and_composited (test_converter.ConverterTests.test_alpha_is_last_and_composited) ... ok
+test_c_scope_option (test_converter.ConverterTests.test_c_scope_option) ... ok
+test_cli_both_directions_and_protect_input (test_converter.ConverterTests.test_cli_both_directions_and_protect_input) ... ok
+test_cpp_asm_ids_are_different (test_converter.ConverterTests.test_cpp_asm_ids_are_different) ... ok
+test_font_style_explicit_reset (test_converter.ConverterTests.test_font_style_explicit_reset) ... ok
+test_include_merging_and_cycles (test_converter.ConverterTests.test_include_merging_and_cycles) ... ok
+test_jsonc_strings_comments_trailing_commas (test_converter.ConverterTests.test_jsonc_strings_comments_trailing_commas) ... ok
+test_mapped_foregrounds_round_trip (test_converter.ConverterTests.test_mapped_foregrounds_round_trip) ... ok
+test_missing_style_means_normal_and_child_font_overrides_default (test_converter.ConverterTests.test_missing_style_means_normal_and_child_font_overrides_default) ... ok
+test_patch_preserves_comments_templates_crlf_and_duplicate_last_value (test_converter.ConverterTests.test_patch_preserves_comments_templates_crlf_and_duplicate_last_value) ... ok
+test_real_sample_regressions (test_converter.ConverterTests.test_real_sample_regressions) ... ok
+test_reverse_language_scopes_and_no_string_collision (test_converter.ConverterTests.test_reverse_language_scopes_and_no_string_collision) ... ok
+test_reverse_template_not_mutated (test_converter.ConverterTests.test_reverse_template_not_mutated) ... ok
+test_scope_priority_and_property_inheritance (test_converter.ConverterTests.test_scope_priority_and_property_inheritance) ... ok
+test_specific_rule_beats_later_generic (test_converter.ConverterTests.test_specific_rule_beats_later_generic) ... ok
+test_token_scope_beats_source_default (test_converter.ConverterTests.test_token_scope_beats_source_default) ... ok
+test_ui_colors_and_brace_attributes_are_separate (test_converter.ConverterTests.test_ui_colors_and_brace_attributes_are_separate) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.336s
+
+OK
